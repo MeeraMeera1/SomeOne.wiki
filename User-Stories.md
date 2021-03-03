@@ -4,12 +4,12 @@
 - [Sign Up](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#sign-up)
 - [Nav Bar](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#nav-bar)
 - [Search](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#search)
-- [Create a Question](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#Create-a-question)
+- [Create a Post](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#Create-a-post)
 - [Messaging](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#messaging)
 
 # User Story Stretch Goals
 
-- [BestFriends](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#BestFriends)
+- [ChatRoom](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#ChatRoom-instant-messaging)
 
 
 ## Authorization
@@ -50,12 +50,20 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 4. **When** I try to click "get started"
    - **Then** I will be redirected to a dashboard with all posts 
 5. **When** I try to click "connect"
-   - **Then** I will be redirected to logIn or SignUp 
+   - **Then** I will be redirected to logIn or SignUp
+6. **When** I try to click on another user to view stats
+   - **Then** I will be redirected to logIn or SignUp  
 
 **Given** that I am a logged-in user
 
 1. **When** I refresh a page
    - **Then** I will still be logged in and stay on that page
+1. **When** I want to access past displayNames used 
+   - **Then** I can view them on my profile stats 
+1. **When** I want to direct Message/connect with another user
+   - **Then** other user has to accept that connection. 
+
+
 
 ## _Sign Up_
 
@@ -163,7 +171,7 @@ As a **logged in or logged out user** I want to **see a list of all the current 
 
 As a **registered user or non-registered user**, I want to **create posts**, so that I and others can **view and answer that question**.
 
-### Posts
+### Questions
 
 - What route will be used to get to the "Post" form?
   - User will be directed to a "Create a Post" form via the `/posts/new` route
@@ -180,9 +188,11 @@ As a **registered user or non-registered user**, I want to **create posts**, so 
   - We will use the `csurf` package
 - What is the difference between logged in and non-logged in users post abilities?
   - logged in users have the option to post anonymously with a chosen display name or post as themselves with chosen username. 
+- How long will posts be accessible?
+  - posts will be deleted after 24 hours
 
 
-## _Messaging_
+## _ Direct Messaging_
 
 As a **logged-in-user** I want to be able to **message** another user, so that I can **create a lasting connection**.
 
@@ -201,6 +211,20 @@ As a **logged-in-user** I want to be able to **message** another user, so that I
   1. **When** I message another user. 
       * **Then** that message will appear in the other users messages.
 
+## _Post Likes and Comments_
+
+As a **user** I want to be able to **comment and like** another users posts.
+
+### Questions
+
+* How long will comments and likes last?
+  * as long as the post lasts 
+
+### Acceptance Criteria
+
+**Given** I am a user that’s signed in.
+  1. **When** I message another user. 
+      * **Then** that message will appear in the other users messages.
 
 
 # User Stories Stretch Goals
