@@ -1,15 +1,16 @@
 # User Stories
 
-- [Authorization](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#authorization)
-- [Sign Up](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#sign-up)
-- [Nav Bar](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#nav-bar)
-- [Search](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#search)
-- [Create a Post](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#Create-a-post)
-- [Messaging](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#messaging)
+- [Authorization](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#authorization)
+- [Sign Up](https://github.com/https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#sign-up)
+- [Nav Bar](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#nav-bar)
+- [Search](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#search)
+- [Create a Post](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#Create-a-post)
+- [Messaging](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#messaging)
+- [Likes/Comments](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#Likes-and-Comments)
 
 # User Story Stretch Goals
 
-- [ChatRoom](https://github.com/markhv-code/pair-yo-pet/wiki/User-Stories#ChatRoom-instant-messaging)
+- [ChatRoom](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#ChatRoom-instant-messaging)
 
 
 ## Authorization
@@ -53,8 +54,9 @@ As an unauthorized user, I want to be able to login to the website via a form, s
    - **Then** I will be redirected to logIn or SignUp
 6. **When** I try to click on another user to view stats
    - **Then** I will be redirected to logIn or SignUp  
-6. **When** I create a post 
-   - **Then** my posts will be deleted after 24 hrs. 
+7. **When** I try to create a post 
+   - **Then** I will be redirected to signup or login 
+ 
 
 **Given** that I am a logged-in user
 
@@ -193,9 +195,8 @@ As a **registered user or non-registered user**, I want to **create posts**, so 
 - What is the difference between logged in and non-logged in users post abilities?
   - logged in users have the option to post anonymously with a chosen display name or post as themselves with chosen username. 
 - How long will posts be accessible?
-  - if user is not logged in posts will delete after 24 hrs 
-  - if user is logged in user can access posts forever through profile stats 
-
+  - if user is logged in user can access posts forever through profile stats
+  - as future functionality user can have option to set a duration for how long they want a certain post visible. 
 
 ## _ Direct Messaging_
 
@@ -216,7 +217,7 @@ As a **logged-in-user** I want to be able to **message/connect** with another us
   1. **When** I message another user. 
       * **Then** that message will appear in the other users messages.
 
-## _Post Likes and Comments_
+## _Likes and Comments_
 
 As a **user** I want to be able to **comment and like** another users posts.
 
@@ -224,13 +225,8 @@ As a **user** I want to be able to **comment and like** another users posts.
 
 * How long will comments and likes last?
   * as long as the post lasts 
-
-### Acceptance Criteria
-
-**Given** I am a user that’s signed in.
-  1. **When** I message another user. 
-      * **Then** that message will appear in the other users messages.
-
+* Who can create comments and likes?
+  * all users 
 
 # User Stories Stretch Goals
 ## _ChatRoom instant messaging_
