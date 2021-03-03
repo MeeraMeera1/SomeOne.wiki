@@ -1,18 +1,3 @@
-# User Stories
-
-- [Authorization](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#authorization)
-- [Sign Up](https://github.com/https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#sign-up)
-- [Nav Bar](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#nav-bar)
-- [Search](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#search)
-- [Create a Post](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#Create-a-post)
-- [Messaging](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#messaging)
-- [Likes/Comments](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#Likes-and-Comments)
-
-# User Story Stretch Goals
-
-- [ChatRoom](https://https://github.com/MeeraMeera1/SomeOne/wiki/User-Stories#ChatRoom-instant-messaging)
-
-
 ## Authorization
 
 As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
