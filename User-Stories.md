@@ -81,6 +81,11 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
   - We will use the `csurf` package
 - Will any extra information be requested?
   - We will request user location (city and state)
+- Will any extra information be requested?
+  - We will request user location (city and state)
+- When will a user have to sign-up?
+  - When user is attempting to directly message another user.
+
 
 
 ### Acceptance Criteria
@@ -104,9 +109,9 @@ As a **logged-in or logged-out user**, I want to **see a Nav Bar** at the top of
   - Navigate between pages and logout
 - What links will there be in the nav bar?
   - Logged in:
-    - Search, Messages, Create Party, Profile
+    - Search, Messages, ChatRoom, Profile
   - Logged out:
-    - Search, Messages, Create Party
+    - Search, Messages, ChatRoom
 - What will be displayed on the user profile dropdown?
   - Username, email, messages, notifications, logout
 - How will the nav bar allow a user to logout?
@@ -136,12 +141,12 @@ As a **logged in or logged out user** I want to **see a list of all the current 
 
 ### Questions
 
-- How many users will be visible on screen at a time?
-  - All users will be listed by time username was created
+- How many users or topics will be visible on screen at a time?
+  - All users and topics will be listed by time username was created
 - How will users narrow down the search criteria?
-  - filter search to people in their area
+  - filter search by topic  
 - What information will users be able to see on users list?
-  - that users current username 
+  - that users current displayName
 - What route is used to view users?
   - A `GET` request to `/api/users`
 
@@ -154,45 +159,40 @@ As a **logged in or logged out user** I want to **see a list of all the current 
 2. **When** I click on a specific user
    - **Then** I will be redirected to a create connection page
 
-## _Create a Question_
+## _Create a Post_
 
-As a **registered user or non-registered user**, I want to **post a question**, so that I and others can **view and answer that question**.
+As a **registered user or non-registered user**, I want to **create posts**, so that I and others can **view and answer that question**.
 
-### Questions
+### Posts
 
-- What route will be used to get to the "Question" form?
-  - User will be directed to a "Create a Question" form via the `/questions/new` route
-  - The form will use a method of `POST` with an action of `/api/questions`
+- What route will be used to get to the "Post" form?
+  - User will be directed to a "Create a Post" form via the `/posts/new` route
+  - The form will use a method of `POST` with an action of `/api/posts`
 - What fields will be shown on the form?
-  - question input field 
-  - hashtag input field 
+  - text input field
+  - tag input field 
+  - optional image input field 
 - What happens when a user enters invalid credentials?
   - Display errors
-- Where will we redirect a user after creating a question?
-  -
-- What happens if a pet already exists with the same name?
-  - pets can have the same name
+- Where will we redirect a user after creating a post?
+  - main feed dashboard 
 - How will we protect from cross-site request forgery?
   - We will use the `csurf` package
+- What is the difference between logged in and non-logged in users post abilities?
+  - logged in users have the option to post anonymously with a chosen display name or post as themselves with chosen username. 
 
-### Acceptance Criteria
-
-**Given** that I am a **logged-in user**
-
-1. **When** I fill in the pet profile form with valid information
-   - **Then** the new pet appears listed
-2. - **When** I add invalid or missing information to the form and attempt to submit
-   - **Then** the form validations fail and return me to the form with an error message.
 
 ## _Messaging_
 
-As a **logged-in-user** I want to be able to **message** another user, so that I can **coordinate playdates with other pets**.
+As a **logged-in-user** I want to be able to **message** another user, so that I can **create a lasting connection**.
 
 ### Questions
 
 * Who can a user message?
-  * Any other user by clicking on the "send message" button on the users profile 
+  * any user they want ?
 * How would the user see messages they have already sent/received
+  * Via the message tab
+* How will the user know who is also a fellow logged in user?
   * Via the profile dropdown menu
 
 ### Acceptance Criteria
@@ -204,18 +204,8 @@ As a **logged-in-user** I want to be able to **message** another user, so that I
 
 
 # User Stories Stretch Goals
-## _BestFriends_
+## _ChatRoom instant messaging_
 
-As a **logged-in-user** I want to be able to **BestFriend** a pet, so that I can keep a record of my pets **BestFriends** 
-### Questions
+As a **user** I want to be able to create chatrooms that other users can join. 
 
-* How would the page let the user know a pet has a “BestFriend”?
-  * Detail view can contain a list of best friends  
-* How would the app update the database with the new friendship?
-  * We will use flask to create a new entry in our bestfriends table 
 
-### Acceptance Criteria
-
-**Given** I am a user that’s signed in.
-  1. **When** I click **add as BestFriend** 
-      * **Then** a drop down option will appear for which of my pets will have the selected pet as a best friend. 
