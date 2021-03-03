@@ -10,7 +10,7 @@
 ## Account Creation, Login, Guest/Demo Login
 * Users can sign up with username, email, and password/confirm password
 * Guest/Demo Login used for demonstration purposes. 
-* Users can't use certain features without logging in (making connections(messaging))
+* Users can't use certain features without logging in (making connections(messaging)creating a post)
 
 ## User Profile
 * Logged in users have access to a profile 
@@ -21,8 +21,7 @@
 * Ordered by time of post creation
 
 ## Posts
-* All users can create posts 
-* Users without an account will lose all activity after 24hrs(may change this to as soon as user leaves site) 
+* Logged in users can create posts  
 
 ## Likes and Comments
 * All users can like and comment on posts 
