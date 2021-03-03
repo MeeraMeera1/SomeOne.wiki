@@ -48,20 +48,24 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 3. **When** I try to fill out the form with a valid email and password and press the "Log In" button
    - **Then** I will be rerouted to my personal profile stats
 4. **When** I try to click "get started"
-   - **Then** I will be redirected to a dashboard with all posts 
+   - **Then** I will be redirected to create a displayName. 
 5. **When** I try to click "connect"
    - **Then** I will be redirected to logIn or SignUp
 6. **When** I try to click on another user to view stats
    - **Then** I will be redirected to logIn or SignUp  
+6. **When** I create a post 
+   - **Then** my posts will be deleted after 24 hrs. 
 
 **Given** that I am a logged-in user
 
 1. **When** I refresh a page
    - **Then** I will still be logged in and stay on that page
-1. **When** I want to access past displayNames used 
+2. **When** I want to access past displayNames used 
    - **Then** I can view them on my profile stats 
-1. **When** I want to direct Message/connect with another user
+3. **When** I want to direct Message/connect with another user
    - **Then** other user has to accept that connection. 
+4. **When** I create a post 
+   - **Then** my posts will be maintained.  
 
 
 
@@ -189,12 +193,13 @@ As a **registered user or non-registered user**, I want to **create posts**, so 
 - What is the difference between logged in and non-logged in users post abilities?
   - logged in users have the option to post anonymously with a chosen display name or post as themselves with chosen username. 
 - How long will posts be accessible?
-  - posts will be deleted after 24 hours
+  - if user is not logged in posts will delete after 24 hrs 
+  - if user is logged in user can access posts forever through profile stats 
 
 
 ## _ Direct Messaging_
 
-As a **logged-in-user** I want to be able to **message** another user, so that I can **create a lasting connection**.
+As a **logged-in-user** I want to be able to **message/connect** with another user, so that I can **create a lasting connection**.
 
 ### Questions
 
